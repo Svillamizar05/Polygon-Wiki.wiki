@@ -29,11 +29,7 @@ Durante el Sprint 2 se trabajó sobre el flujo de ejecución del proceso product
 
 **Mejora adicional de interfaz:** se implementó una leyenda de notación de colores de las OP para facilitar la identificación de las clasificaciones Proceso normal, Urgente y Acompañamiento de IP. Esta mejora está documentada en el [PR #59](https://github.com/SimonCastroV/Polygon/pull/59) y cuenta con dos pruebas automáticas de componente. Su identificador en el backlog está pendiente de confirmación, ya que HU-03 corresponde a Recuperar contraseña.
 
-En **HU-19**, el operario registra las verificaciones operacionales y controla el avance de cada materia prima mediante los estados Pendiente, Pesando y Pesado. El sistema conserva la información asociada a la OP y registra la trazabilidad del proceso.
-
-En **HU-20**, una vez completado el pesaje, la OP se envía al Supervisor de Pesaje para su revisión. El supervisor puede aprobarla y permitir su avance a Mezcla, o devolverla a Pesaje indicando obligatoriamente el motivo de devolución.
-
-En **HU-22 y HU-23**, el sistema permite registrar el proceso de Mezcla, gestionar los turnos y confirmar el envío a Extrusión cuando se cumplen las condiciones requeridas.
+En **HU-21/HU-22/HU-23**, el operario de Mezcla ve su cola, registra el alistamiento y los turnos de mezcla, y el supervisor envía la OP al siguiente proceso de su ruta (Extrusión o directo a Calidad) validando que el turno esté cerrado y el destino autorizado. En **HU-24/HU-25**, el operario de Extrusión registra el despeje de línea y los turnos (con carta de procesos) y el supervisor finaliza y envía a Control de Calidad. En **HU-26/HU-27**, el inspector de Calidad recibe la OP, registra el resultado de la inspección y la aprueba (pasa a Empaque), pide un ajuste o la envía a reproceso.
 
 **Regla de proceso:** el sistema valida que la información obligatoria de cada etapa esté completa antes de permitir el avance de la OP. Por ejemplo, el envío de Mezcla a Extrusión exige el cierre de los turnos y un destino autorizado.
 
@@ -41,16 +37,12 @@ Las funcionalidades se encuentran implementadas en el repositorio y cuentan con 
 
 ### 1.2 Gestión técnica del desarrollo
 
-- **Control de versiones (Git):** el desarrollo se organizó mediante GitHub Flow, utilizando ramas independientes por historia de usuario (`feature/hu-XX-...`). Los cambios se integraron a `main` mediante *pull requests*, permitiendo mantener la trazabilidad entre las funcionalidades desarrolladas y sus respectivos cambios en el repositorio.
+- **Control de versiones (Git):** el trabajo se organizó en ramas por historia de usuario (`feature/hu-XX-...`), integradas a `main` mediante *pull requests* revisados. El historial del repositorio conserva los *merges* de cada HU del Sprint.
 
-- **Contenido del repositorio:** el proyecto contiene el código del MVP, desarrollado con Vue 3 y Vite para el frontend, Django REST Framework para el backend y PostgreSQL como sistema de gestión de bases de datos. Durante el Sprint 2 se incorporaron las funcionalidades de Pesaje, Supervisión de Pesaje, Mezcla y envío a Extrusión.
+- **Contenido del repositorio:** el repositorio contiene el código del MVP (frontend en Vue 3 + Vite, backend en Django REST con PostgreSQL). El flujo entregado en este Sprint (Mezcla, Extrusión y Control de Calidad) está presente en las apps `Backend/apps/mezcla`, `Backend/apps/extrusion` y `Backend/apps/calidad`, y en `Frontend/src/views/mezcla`, `Frontend/src/views/extrusion` y `Frontend/src/views/calidad`.
 
-- **Convención de commits:** se emplearon mensajes descriptivos siguiendo convenciones como `feat`, `fix` y `chore`, facilitando la identificación de nuevas funcionalidades, correcciones y tareas de mantenimiento. Los commits relacionados con historias de usuario incluyen su identificador cuando corresponde.
-
-- **Integración de funcionalidades:** las historias HU-19, HU-20, HU-22 y HU-23 se desarrollaron en ramas de funcionalidad y se integraron mediante *pull requests*. La mejora de la leyenda de colores también se incorporó mediante un PR independiente.
-
-- **Trazabilidad del desarrollo:** GitHub permite consultar el historial de commits, las ramas de trabajo y los *pull requests* asociados a las funcionalidades del Sprint, facilitando el seguimiento de los cambios realizados.
-
+- **Convención de commits:** se usa un estilo convencional (`feat`, `fix`, `chore`) con el identificador de la HU cuando corresponde, lo que facilita la trazabilidad entre commit e historia de usuario.
+- **Trazabilidad del backlog:** cada HU se asocia a su *issue* del GitHub Project "Backlog Polygon" (#16, #22, #29–#35) y a sus *pull requests*
 
 ---
 
