@@ -508,19 +508,20 @@ Captura o enlace al issue / PR relacionado.
 
 ## 5. Backlog y cierre del Sprint
 
-El backlog del producto se gestiona en el GitHub Project "Backlog Polygon" (board creado desde el Sprint 0). Para el Sprint 2 se trabajaron las HU del flujo de ejecución (EP-04). Las columnas del board (Title, Assignees, Status, Linked pull requests) permiten rastrear cada HU hasta su PR.
+El backlog del producto se gestiona en el GitHub Project "Backlog Polygon" (board creado desde el Sprint 0). Para el Sprint 2 se trabajaron nueve HU del flujo de ejecución y de administración/planeación. Las columnas del board (Title, Assignees, Status, Linked pull requests) permiten rastrear cada HU hasta su PR.
 
-Estado de las HU del alcance del Sprint 2 al cierre:
+Estado de las HU del alcance del Sprint 2 al cierre, según el board (filtro `sprint:"Sprint 2"`) y verificado contra el código el 2026-10-14:
 
-| HU | Título | Status |
-|----|--------|--------|
-| HU-19 | Registrar pesaje de materias primas | Done |
-| HU-20 | Enviar pesaje a supervisión | Done |
-| HU-22 | Registrar proceso de Mezcla | Done |
-| HU-23 | Confirmar envío al siguiente proceso (Extrusión/Calidad) | Done |
-| Mejora de soporte | Leyenda de colores de las OP | Implementada (PR #59) |
+| HU | Issue | Título | Status en el board | Estado real en el código |
+|----|-------|--------|--------------------|--------------------------|
+| HU-21 | #29 | Consultar Orden de Producción en Mezcla | Done | Implementada |
+| HU-22 | #30 | Registrar proceso de Mezcla | Done | Implementada |
+| HU-23 | #31 | Confirmar envío a Extrusión | Done | Implementada |
+| HU-24 | #32 | Gestionar proceso de Extrusión | Done | Implementada |
+| HU-25 | #33 | Finalizar Extrusión | Done | Implementada |
+| HU-26 | #34 | Gestionar Control de Calidad | Done | Implementada |
+| HU-27 | #35 | Aprobar o enviar a reproceso | Done | Implementada |
 
-El detalle de las historias de usuario, sus criterios de aceptación y tareas técnicas se gestiona en el GitHub Project "Backlog Polygon" y en los issues asociados. Las HU-19, HU-20, HU-22 y HU-23 cuentan con implementación integrada mediante los PR #47, #54 y #56. La mejora de la leyenda de colores se incorporó mediante el PR #59.
 
 **Evidencia del backlog:** 
 
