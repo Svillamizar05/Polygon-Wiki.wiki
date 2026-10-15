@@ -84,54 +84,48 @@ Archivo de la prueba: `Frontend/src/components/produccion/__tests__/LeyendaColor
 
 **Evidencia de integración continua:** [GitHub Actions - CI](https://github.com/SimonCastroV/Polygon/actions/runs/38364900655).
 
-**Evidencia visual:** `__(completar: captura de pantalla de la ejecución de las dos pruebas en Vitest)__`.
-
 ### 2.3 Documento Maestro de Pruebas (backend Django/DRF)
 
-Esta sección consolida el inventario de pruebas automatizadas del backend Django/DRF y la tabla maestra `Funcionalidad | Tipo de Prueba | Justificación`, identificando las funcionalidades cubiertas y los escenarios de Happy Path y Flujo Alternativo.
+Esta sección consolida el inventario de pruebas automáticas del backend Django/DRF y la tabla maestra `Funcionalidad | Tipo de Prueba | Justificación`, identificando las funcionalidades cubiertas y los escenarios de Happy Path y Flujo Alternativo.
 
 #### Introducción
 
-Este documento inventaría, aplicación por aplicación del backend Django/DRF, el estado de las pruebas automáticas del proyecto Polygon y consolida, en una tabla de tres columnas (`Funcionalidad`, `Tipo de Prueba`, `Justificación`), qué funcionalidades están cubiertas y cuáles quedan pendientes de completar.
+Este documento inventaría, aplicación por aplicación del backend Django/DRF, el estado de las pruebas automáticas del proyecto Polygon y consolida, en una tabla de tres columnas (`Funcionalidad`, `Tipo de Prueba`, `Justificación`), qué funcionalidades están cubiertas y cuáles quedan `pendiente de completar`.
 
-**Fecha de la auditoría:** 2026-10-13.
+**Fecha de la auditoría:** 2026-10-14.
 
-El estado aquí registrado proviene de la revisión del repositorio y de los archivos `Backend/apps/<app>/tests.py`.
-
-La auditoría identificó **162 métodos de prueba en el backend**, distribuidos entre las aplicaciones del proyecto. Esta cifra corresponde al inventario estático del código y no debe confundirse con el resultado de una ejecución de la suite.
-
-Los resultados de ejecución y las métricas de cobertura se documentan por separado, utilizando únicamente evidencia verificable.
+El estado aquí registrado proviene de la revisión directa del repositorio: cada afirmación sobre el estado de pruebas de una aplicación se respalda con la ruta relativa del archivo que la sustenta. El conteo de métodos se obtuvo contando las definiciones `def test_` por archivo. **Esta cifra corresponde al inventario estático del código y no equivale al resultado de una ejecución de la suite**; los resultados de ejecución y la cobertura se documentan por separado y únicamente con evidencia verificable.
 
 #### Inventario por aplicación
 
-Se auditan **once aplicaciones** del backend presentes en `Backend/apps/`. Cada entrada indica el estado de sus pruebas automatizadas y la ruta relativa que permite verificarlo.
+Se auditan las aplicaciones del backend presentes en `Backend/apps/`. Cada entrada indica si cuenta con pruebas automáticas, el número de métodos `test_` identificados y la ruta que lo respalda.
 
-1. **`mezcla`** — Con pruebas automáticas funcionales. Fuente: `Backend/apps/mezcla/tests.py`.
-2. **`pesaje`** — Con pruebas automáticas funcionales. Fuente: `Backend/apps/pesaje/tests.py`.
-3. **`produccion`** — Con pruebas automáticas funcionales. Fuente: `Backend/apps/produccion/tests.py`.
-4. **`usuarios`** — Con pruebas automáticas funcionales. Fuente: `Backend/apps/usuarios/tests.py`.
-5. **`extrusion`** — Con pruebas automáticas. Fuente: `Backend/apps/extrusion/tests.py` (11 métodos de prueba).
-6. **`hoja_azul`** — Con pruebas automáticas. Fuente: `Backend/apps/hoja_azul/tests.py` (7 métodos de prueba).
-7. **`picky`** — Con pruebas estructurales de regresión. Fuente: `Backend/apps/picky/tests.py` (3 métodos de prueba).
-8. **`calidad`** — Sin pruebas funcionales identificadas en la auditoría.
-9. **`empaque`** — Sin pruebas funcionales identificadas en la auditoría.
-10. **`picking`** — Sin pruebas funcionales identificadas en la auditoría.
-11. **`reportes`** — Sin pruebas funcionales identificadas en la auditoría.
+| Aplicación | Pruebas automáticas | Métodos `test_` | Fuente |
+|------------|---------------------|-----------------|--------|
+| `mezcla` | Sí (funcionales) | 65 | `Backend/apps/mezcla/tests.py` (36), `Backend/apps/mezcla/test_hu22_formatos.py` (27), `Backend/apps/mezcla/test_hoja_proceso.py` (2) |
+| `pesaje` | Sí (funcionales) | 36 | `Backend/apps/pesaje/tests.py` |
+| `produccion` | Sí (funcionales) | 26 | `Backend/apps/produccion/tests.py` |
+| `calidad` | Sí (funcionales) | 18 | `Backend/apps/calidad/tests.py` |
+| `extrusion` | Sí (funcionales) | 13 | `Backend/apps/extrusion/tests.py` |
+| `hoja_azul` | Sí (funcionales) | 7 | `Backend/apps/hoja_azul/tests.py` |
+| `usuarios` | Sí (funcionales) | 6 | `Backend/apps/usuarios/tests.py` |
+| `empaque` | Solo estructurales | 3 | `Backend/apps/empaque/tests.py` |
+| `picking` | Solo estructurales | 3 | `Backend/apps/picking/tests.py` |
+| `picky` | Solo estructurales | 3 | `Backend/apps/picky/tests.py` |
+| `reportes` | Solo estructurales | 3 | `Backend/apps/reportes/tests.py` |
 
 **Resumen de la auditoría:**
 
 - Total de aplicaciones auditadas: **11**.
-- Métodos de prueba identificados en el backend: **162**.
-- Pruebas automatizadas de componente en el frontend: **2**.
-- Algunas aplicaciones cuentan únicamente con pruebas estructurales; estas no deben confundirse con pruebas funcionales de Happy Path y Flujo Alternativo.
-
-**Discrepancias corregidas:** se actualiza el inventario para incluir las pruebas existentes en `extrusion`, `hoja_azul` y `picky`, que no estaban correctamente representadas en la versión anterior de la Wiki.
+- Métodos `test_` identificados en el backend (inventario estático): **183**.
+- Pruebas automatizadas de componente en el frontend: **2** (`LeyendaColoresOP.spec.js`).
+- Las aplicaciones `empaque`, `picking`, `picky` y `reportes` cuentan únicamente con pruebas estructurales (3 métodos cada una), que no acreditan por sí solas cobertura funcional de Happy Path y Flujo Alternativo.
 
 #### Convenciones de la tabla
 
 - La columna `Tipo de Prueba` toma los valores `Happy Path` o `Flujo Alternativo`. Las funcionalidades sin alguno de los dos caminos se marcan como `pendiente de completar`.
 - La columna `Justificación` relaciona cada prueba con la Historia de Usuario o el Caso de Prueba correspondiente y cita el archivo y método que la respalda.
-- El inventario estático identifica 162 métodos de prueba en el backend. Los resultados de ejecución se documentan de manera independiente.
+- El inventario estático identifica 183 métodos `test_` en el backend. 
 - La cobertura porcentual del código queda pendiente de confirmación mediante un reporte verificable de `coverage`.
 
 #### Tabla maestra: Funcionalidad | Tipo de Prueba | Justificación
