@@ -577,7 +577,7 @@ Este espacio de trabajo facilitó la comunicación entre los integrantes y la co
 
 Se cuenta con el registro de la reunión realizada mediante Microsoft Teams, incluyendo su fecha, duración y disponibilidad de grabación y transcripción.
 
-![Evidencia de reunión de seguimiento del Sprint 2](E17_Reunion_Sumicolor_13Oct.png)
+<img width="890" height="221" alt="E17_Reunion_Sumicolor_13Oct" src="https://github.com/user-attachments/assets/4e68ece3-3eab-4752-ada7-760671a55444" />
 
 ---
 
