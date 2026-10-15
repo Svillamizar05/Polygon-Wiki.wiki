@@ -464,18 +464,28 @@ Los umbrales por hipótesis están propuestos arriba; el equipo y el Product Own
 
 | CP | HU | Descripción | Pasos | Resultado esperado | Resultado |
 |----|----|-------------|-------|--------------------|-----------|
-| CP-01 | HU-19 | Registrar pesaje con datos válidos | 1. Abrir una OP en estado Pesaje. 2. Confirmar su recepción. 3. Completar el formulario de condiciones. 4. Marcar el avance de las materias primas. 5. Guardar. | El registro queda asociado a la OP, los datos persisten y se muestra el avance de cada materia prima. | 
-<img width="1503" height="568" alt="E03_CP01_Pesaje_Valido" src="https://github.com/user-attachments/assets/33820613-9369-42a4-91cd-dd0e734d9519" />
- |
-| CP-02 | HU-19 | Bloquear pesaje incompleto | 1. Abrir una OP en Pesaje. 2. Dejar un campo obligatorio vacío. 3. Intentar guardar/avanzar. | El sistema impide avanzar y señala el campo faltante. | Pendiente de evidencia |
-| CP-03 | HU-20 | Confirmar envío a supervisión | 1. Completar el Pesaje. 2. Enviar la OP a supervisión. 3. Aprobar la OP desde el rol supervisor. | La OP pasa a `supervision_pesaje` y, tras la aprobación del supervisor, cambia a Mezcla. | Pendiente de evidencia |
-| CP-04 | HU-22 | Registrar turno de Mezcla con datos válidos | 1. Abrir OP en Mezcla. 2. Diligenciar alistamiento (operario, equipo, lote). 3. Registrar turno (pesos, tandas, tiempo, RPM, temperatura, amperaje). 4. Guardar. | El turno se registra y queda asociado a la OP con su trazabilidad. | Pendiente de evidencia |
-| CP-05 | HU-22 | Validar peso final del turno | 1. Registrar turno sin marcar peso final verificado. 2. Intentar cerrar. | El sistema exige la verificación del peso final antes de cerrar. | Pendiente de evidencia |
-| CP-06 | HU-23 | Enviar a Extrusión con mezcla cerrada y destino autorizado | 1. Cerrar el turno de mezcla. 2. Elegir destino Extrusión. 3. Confirmar. | La OP cambia a estado Extrusión. | Pendiente de evidencia |
-| CP-07 | HU-23 | Impedir envío a Extrusión sin cerrar mezcla | 1. Con un turno de mezcla abierto, intentar enviar a Extrusión. | El sistema bloquea el envío e indica que debe cerrarse la mezcla. | Pendiente de evidencia |
-| CP-08 | Por confirmar | Leyenda de colores visible y consistente | 1. Abrir la vista de Órdenes de Producción. | La leyenda muestra las tres clasificaciones con el mismo color que las cards. | Pendiente de evidencia |
+| CP-01 | HU-19 | Registrar pesaje con datos válidos | 1. Abrir una OP en estado Pesaje. 2. Confirmar su recepción. 3. Completar el formulario de condiciones. 4. Marcar el avance de las materias primas. 5. Guardar. | El registro queda asociado a la OP, los datos persisten y se muestra el avance de cada materia prima. |Evidencia adjuntada después de la tabla|
+| CP-02 | HU-19 | Bloquear pesaje incompleto | 1. Abrir una OP en Pesaje. 2. Dejar un campo obligatorio vacío. 3. Intentar guardar/avanzar. | El sistema impide avanzar y señala el campo faltante. | Evidencia adjuntada después de la tabla |
+| CP-03 | HU-20 | Confirmar envío a supervisión | 1. Completar el Pesaje. 2. Enviar la OP a supervisión. 3. Aprobar la OP desde el rol supervisor. | La OP pasa a `supervision_pesaje` y, tras la aprobación del supervisor, cambia a Mezcla. | Evidencia adjuntada después de la tabla |
+| CP-04 | HU-22 | Registrar turno de Mezcla con datos válidos | 1. Abrir OP en Mezcla. 2. Diligenciar alistamiento (operario, equipo, lote). 3. Registrar turno (pesos, tandas, tiempo, RPM, temperatura, amperaje). 4. Guardar. | El turno se registra y queda asociado a la OP con su trazabilidad. | Evidencia adjuntada después de la tabla |
+| CP-05 | HU-22 | Validar peso final del turno | 1. Registrar turno sin marcar peso final verificado. 2. Intentar cerrar. | El sistema exige la verificación del peso final antes de cerrar. | Evidencia adjuntada después de la tabla |
+| CP-06 | HU-23 | Enviar a Extrusión con mezcla cerrada y destino autorizado | 1. Cerrar el turno de mezcla. 2. Elegir destino Extrusión. 3. Confirmar. | La OP cambia a estado Extrusión. | PEvidencia adjuntada después de la tabla |
+| CP-07 | HU-23 | Impedir envío a Extrusión sin cerrar mezcla | 1. Con un turno de mezcla abierto, intentar enviar a Extrusión. | El sistema bloquea el envío e indica que debe cerrarse la mezcla. | Evidencia adjuntada después de la tabla |
+| CP-08 | Por confirmar | Leyenda de colores visible y consistente | 1. Abrir la vista de Órdenes de Producción. | La leyenda muestra las tres clasificaciones con el mismo color que las cards. | Evidencia adjuntada después de la tabla |
 
-> Para la evidencia visual de cada CP, el equipo adjunta la captura correspondiente en el ítem del CP dentro de la herramienta de gestión: `__(completar: capturas de la ejecución de cada CP)__`.
+> Para la evidencia visual de cada CP, el equipo adjunta la captura correspondiente en el ítem del CP dentro de la herramienta de gestión: 
+
+<img width="1503" height="568" alt="E03_CP01_Pesaje_Valido" src="https://github.com/user-attachments/assets/17cc7207-ed86-424a-a4cd-fc29297cb5e8" />
+<img width="1513" height="748" alt="E05_CP03_Envio_Supervision" src="https://github.com/user-attachments/assets/fa5a4fab-9aae-4535-95b2-77f4690c9bea" />
+<img width="1352" height="718" alt="E05_CP03_Revision_Supervisor" src="https://github.com/user-attachments/assets/06e74da7-f520-45bb-91a0-83a09d555761" />
+<img width="1370" height="722" alt="E06_CP04_Registro_Mezcla1" src="https://github.com/user-attachments/assets/f06a5179-89c2-44ab-a795-49d02967f2c3" />
+<img width="1366" height="685" alt="E07_CP05_Validacion_Peso_Final" src="https://github.com/user-attachments/assets/58e5e23c-6757-4f31-b16b-bcb877de2c01" />
+<img width="1367" height="680" alt="E08_CP07_Bloqueo_Envio_Resuelto" src="https://github.com/user-attachments/assets/f5ca67a3-82ce-460f-8146-5a0d62e9633b" />
+<img width="1368" height="721" alt="E13_Envio_Exitoso_Extrusion" src="https://github.com/user-attachments/assets/4f92e7fb-eec8-4021-ad99-56b77152f28a" />
+<img width="780" height="225" alt="E14_Vitest_2_Pruebas" src="https://github.com/user-attachments/assets/5ac74b2c-b71d-4ad9-8153-776b63fb20d4" />
+<img width="707" height="156" alt="E15_Backend_180_Pruebas" src="https://github.com/user-attachments/assets/e139d755-ea18-4b0c-a185-8e2fd2424c8d" />
+<img width="616" height="226" alt="E16_Backend_Coverage_94" src="https://github.com/user-attachments/assets/973b2977-055c-4c3b-8e9b-bf384531f7a0" />
+
 
 ### 4.2 Reporte de bugs
 
