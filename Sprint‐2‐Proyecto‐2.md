@@ -2,7 +2,6 @@
 
 > Wiki del Sprint 2 del Proyecto Integrador 2. La estructura sigue el documento maestro del Sprint 2 (secciones: Desarrollo de código / MVP, Pruebas automáticas de software, Protocolo de pruebas de usabilidad, Casos de prueba, Backlog y ceremonias, Caso de negocio y Sustentación). Al final se añade una sección propia: **Mejoras de la retroalimentación de sprints pasados**.
 >
-> Convención: donde una fecha o un nombre concreto deba confirmarlo el equipo, aparece un hueco corto del tipo `__(completar)__`. El resto del contenido está redactado y cerrado.
 
 ## Sprint Goal
 
