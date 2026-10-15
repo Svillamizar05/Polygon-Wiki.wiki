@@ -17,8 +17,6 @@ Durante el Sprint 2 se trabajó sobre el flujo de ejecución del proceso product
 
 | HU | Issue | Título | Etapa / épica | Estado en el repositorio | Evidencia (código verificado) |
 |----|-------|--------|---------------|--------------------------|-------------------------------|
-| HU-08 | #16 | Configurar formularios | Administración (EP-02) | **No implementada en código** | No existe modelo, endpoint ni vista de configuración de formularios. Los formularios están definidos en código por módulo, no son configurables por el administrador. [EVIDENCIA PENDIENTE: confirmar alcance real de HU-08] |
-| HU-14 | #22 | Cancelar Orden de Producción | Planeación (EP-03) | **No implementada en código** | Solo existe el valor de estado `CANCELADA` en `Backend/apps/produccion/models.py`. No hay endpoint de cancelación, ni campo de motivo, ni acción en el frontend. [EVIDENCIA PENDIENTE: confirmar alcance real de HU-14] |
 | HU-21 | #29 | Consultar Orden de Producción en Mezcla | Mezcla (EP-04) | Implementada | Cola por rol en `Backend/apps/produccion/views.py` (`ordenes_visibles_para`, filtro `estado=MEZCLA`); `Frontend/src/views/mezcla/OrdenesMezcla.vue` |
 | HU-22 | #30 | Registrar proceso de Mezcla | Mezcla (EP-04) | Implementada | `Backend/apps/mezcla/views.py` (`RegistroMezclaView`, `TurnosMezclaView`); `Frontend/src/views/mezcla/RegistroMezcla.vue`; [PR #54](https://github.com/SimonCastroV/Polygon/pull/54) |
 | HU-23 | #31 | Confirmar envío a Extrusión | Mezcla → Extrusión (EP-04) | Implementada | `Backend/apps/mezcla/views.py` (`EnviarSiguienteProcesoView`, circuito supervisor); `Frontend/src/views/mezcla/OrdenMezclaDetalle.vue` |
