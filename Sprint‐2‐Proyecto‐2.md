@@ -331,7 +331,10 @@ Estos controles permiten identificar errores automáticamente durante la integra
 
 **Evidencia del CI:** [Ejecución exitosa en GitHub Actions](https://github.com/SimonCastroV/Polygon/actions/runs/38364900655).
 
-**Evidencia visual:** `__(completar: captura de pantalla del workflow ejecutado correctamente)__`.
+**Evidencia visual:** 
+
+<img width="765" height="809" alt="E01_CI_GitHub_Actions" src="https://github.com/user-attachments/assets/6ad00bc1-292b-4a54-93b8-6111ab8b8082" />
+
 
 ### 2.5 Análisis estático y seguridad
 
@@ -461,7 +464,9 @@ Los umbrales por hipótesis están propuestos arriba; el equipo y el Product Own
 
 | CP | HU | Descripción | Pasos | Resultado esperado | Resultado |
 |----|----|-------------|-------|--------------------|-----------|
-| CP-01 | HU-19 | Registrar pesaje con datos válidos | 1. Abrir una OP en estado Pesaje. 2. Confirmar su recepción. 3. Completar el formulario de condiciones. 4. Marcar el avance de las materias primas. 5. Guardar. | El registro queda asociado a la OP, los datos persisten y se muestra el avance de cada materia prima. | Pendiente de evidencia |
+| CP-01 | HU-19 | Registrar pesaje con datos válidos | 1. Abrir una OP en estado Pesaje. 2. Confirmar su recepción. 3. Completar el formulario de condiciones. 4. Marcar el avance de las materias primas. 5. Guardar. | El registro queda asociado a la OP, los datos persisten y se muestra el avance de cada materia prima. | 
+<img width="1503" height="568" alt="E03_CP01_Pesaje_Valido" src="https://github.com/user-attachments/assets/33820613-9369-42a4-91cd-dd0e734d9519" />
+ |
 | CP-02 | HU-19 | Bloquear pesaje incompleto | 1. Abrir una OP en Pesaje. 2. Dejar un campo obligatorio vacío. 3. Intentar guardar/avanzar. | El sistema impide avanzar y señala el campo faltante. | Pendiente de evidencia |
 | CP-03 | HU-20 | Confirmar envío a supervisión | 1. Completar el Pesaje. 2. Enviar la OP a supervisión. 3. Aprobar la OP desde el rol supervisor. | La OP pasa a `supervision_pesaje` y, tras la aprobación del supervisor, cambia a Mezcla. | Pendiente de evidencia |
 | CP-04 | HU-22 | Registrar turno de Mezcla con datos válidos | 1. Abrir OP en Mezcla. 2. Diligenciar alistamiento (operario, equipo, lote). 3. Registrar turno (pesos, tandas, tiempo, RPM, temperatura, amperaje). 4. Guardar. | El turno se registra y queda asociado a la OP con su trazabilidad. | Pendiente de evidencia |
@@ -522,9 +527,10 @@ Estado de las HU del alcance del Sprint 2 al cierre:
 
 El detalle de las historias de usuario, sus criterios de aceptación y tareas técnicas se gestiona en el GitHub Project "Backlog Polygon" y en los issues asociados. Las HU-19, HU-20, HU-22 y HU-23 cuentan con implementación integrada mediante los PR #47, #54 y #56. La mejora de la leyenda de colores se incorporó mediante el PR #59.
 
-Los *story points* de cada HU se registran en el campo correspondiente del Project: `__(completar: story points acordados en el Planning)__`.
+**Evidencia del backlog:** 
 
-**Evidencia del backlog:** `__(completar: captura del GitHub Project con las HU del Sprint 2 y sus estados)__`.
+<img width="1800" height="558" alt="E02_Backlog_Sprint2" src="https://github.com/user-attachments/assets/e4d75026-943e-43ed-b567-ffe79fa74301" />
+
 
 ---
 
