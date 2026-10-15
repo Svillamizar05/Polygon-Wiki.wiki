@@ -550,56 +550,34 @@ El detalle de las historias de usuario, sus criterios de aceptación y tareas t�
 
 ## 6. Evidencias de las ceremonias
 
-> Actas de las ceremonias del Sprint 2. Se conserva el registro de temas relacionados con el desarrollo del incremento. Las fechas, participantes, decisiones tomadas y evidencias de cada reunión deben completarse y validarse con los registros del equipo.
+Durante el Sprint 2, el equipo Polygon realizó una reunión interna de seguimiento para revisar los avances del proyecto, compartir retroalimentación y discutir actualizaciones relacionadas con el flujo del sistema.
 
-### Acta - Sprint Planning
+### 6.1 Acta de reunión - Seguimiento del Sprint 2
 
-- **Fecha:** `__(completar: fecha del Planning)__`
-- **Participantes:** equipo Polygon (Scrum Master, desarrolladores, arquitecto, UX). `__(completar: nombres)__`
-- **Temas tratados:**
-  - Definición del *sprint goal*: avanzar el flujo productivo (Pesaje, Mezcla, envío a Extrusión) manteniendo la trazabilidad entre etapas.
-  - Selección de las HU del alcance: HU-19, HU-20, HU-22, HU-23 y la mejora de la leyenda de colores de las OP.  - Acuerdo de incorporar un runner de pruebas automáticas (Vitest) para cumplir la regla de mínimo 2 pruebas por funcionalidad.
-- **Acuerdos:**
-  - Trabajar cada HU en su propia rama `feature/hu-XX` e integrar por *pull request* revisado.
-  - No permitir que una OP avance de etapa con información obligatoria incompleta.
-  - Documentar los casos de prueba derivados de los criterios de aceptación de cada HU.
+- **Fecha:** 13 de octubre de 2026.
+- **Horario:** 3:02 p. m. – 4:05 p. m.
+- **Duración:** 1 hora, 3 minutos y 40 segundos.
+- **Modalidad:** Virtual, mediante Microsoft Teams.
+- **Participantes:** Integrantes del equipo Polygon.
 
-### Acta - Daily Scrum
+#### Temas tratados
 
-- **Fecha(s):** dailies del Sprint. `__(completar: fechas)__`
-- **Participantes:** equipo Polygon. `__(completar: nombres)__`
-- **Temas tratados (consolidado del Sprint):**
-  - Avance del flujo de Pesaje (HU-19/HU-20) y su integración con el estado de la OP.
-  - Avance del registro de Mezcla por turnos (HU-22): alistamiento, pesos, tandas, variables de proceso.
-  - Implementación de la validación de cierre de mezcla y destino autorizado para el envío a Extrusión (HU-23).
-  - Incorporación de la leyenda de colores y sus pruebas automáticas.
-- **Impedimentos y acuerdos:**
-  - Ajuste en la validación de HU-23 (cierre de mezcla + destino) resuelto dentro de la rama antes del *merge*.
-  - Los hallazgos de análisis estático preexistentes (backend y frontend) se corrigieron en una tarea dedicada; `ruff` y `eslint` quedan sin hallazgos.
+- Revisión de los avances del desarrollo del proyecto.
+- Retroalimentación interna entre los integrantes del equipo.
+- Discusión de actualizaciones y ajustes en el flujo del sistema.
+- Seguimiento del estado general del Sprint 2.
 
-### Acta - Sprint Review
+#### Resultados de la reunión
 
-- **Fecha:** `__(completar: fecha de la Review)__`
-- **Participantes:** equipo Polygon y cliente/*stakeholders*. `__(completar: asistentes)__`
-- **Temas tratados:**
-  - Demostración del flujo Pesaje -> Mezcla -> Extrusión sobre una OP de ejemplo.
-  - Presentación de la leyenda de colores de las OP y de las pruebas automáticas en verde.
-- **Acuerdos:**
-  - El incremento cumple el *sprint goal* del flujo productivo comprometido.
-  - Se demuestra el pipeline de CI (jobs `backend` y `frontend`) corriendo pruebas, análisis estático y seguridad en cada *pull request*.
+La reunión permitió revisar el progreso del Sprint 2, compartir observaciones sobre las funcionalidades desarrolladas e identificar aspectos del flujo del sistema que requerían seguimiento o ajustes.
 
-### Acta - Sprint Retrospective
+Este espacio de trabajo facilitó la comunicación entre los integrantes y la coordinación de las actividades relacionadas con el desarrollo del MVP.
 
-- **Fecha:** `__(completar: fecha de la Retrospectiva)__`
-- **Participantes:** equipo Polygon. `__(completar: nombres)__`
-- **Temas tratados:**
-  - Qué funcionó: el trabajo por ramas y PR mantuvo el `main` estable; derivar los CP de los criterios de aceptación dio claridad.
-  - Qué mejorar: validar en una corrida real sobre un PR el *workflow* de CI ya configurado y afinar los umbrales acordables (cobertura, severidad de `npm audit`, `timeout`).
-- **Acuerdos de mejora:**
-  - CI habilitado con ejecución de pruebas, análisis estático, seguridad y control de *coverage* (`.github/workflows/ci.yml`); queda activar la protección de rama en el Sprint 3.
-  - Mantener la regla de mínimo 2 pruebas automáticas por funcionalidad nueva.
+#### Evidencia de la reunión
 
-> Evidencia audiovisual de las ceremonias (fotos/grabaciones): `__(completar: enlaces o adjuntos de las ceremonias efectivamente realizadas)__`.
+Se cuenta con el registro de la reunión realizada mediante Microsoft Teams, incluyendo su fecha, duración y disponibilidad de grabación y transcripción.
+
+![Evidencia de reunión de seguimiento del Sprint 2](E17_Reunion_Sumicolor_13Oct.png)
 
 ---
 
