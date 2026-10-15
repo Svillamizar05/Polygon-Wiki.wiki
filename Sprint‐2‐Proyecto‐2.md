@@ -295,9 +295,6 @@ Esta cifra corresponde al inventario estático de métodos y no constituye, por 
 **Evidencias:**
 
 - **Integración continua:** [GitHub Actions - CI](https://github.com/SimonCastroV/Polygon/actions/runs/38364900655).
-- **Captura de la ejecución registrada:** `__(completar: captura o registro de la ejecución de 137 pruebas)__`.
-- **Ejecución actualizada de la suite:** `__(completar: comando, fecha, número de pruebas descubiertas y resultado de una nueva ejecución)__`.
-- **Cobertura de código:** `__(completar: porcentaje de cobertura obtenido mediante un reporte verificable de coverage)__`.
 
 La integración continua permite comprobar el estado de los controles automatizados configurados en el repositorio. Las cifras de pruebas ejecutadas y de cobertura porcentual se reportarán únicamente cuando se disponga de sus resultados verificables.
 
@@ -359,12 +356,12 @@ Criterios de reclutamiento del participante objetivo:
 | Edad | Perfil representativo de la planta, incluyendo **personas mayores de 50 años**, por ser el grupo donde la baja experiencia tecnológica y las limitaciones de visión/motricidad fina más impactan la usabilidad (ver RNF-07). |
 | Dispositivo habitual | Tableta Android y/o computador de escritorio, según su estación de trabajo. |
 
-> El Sprint 0 describe el perfil como "operarios de planta con distintos niveles de experiencia tecnológica" y motiva RNF-06/07 con ese perfil; el rango de edad concreto (mayores de 50 años) es la interpretación del equipo para efectos de reclutamiento. Confirmar la distribución real de edades y experiencia por rol con el Product Owner: `__(completar: distribución de edades y experiencia tecnológica del personal real)__`.
+> El Sprint 0 describe el perfil como "operarios de planta con distintos niveles de experiencia tecnológica" y motiva RNF-06/07 con ese perfil; el rango de edad concreto (mayores de 50 años) es la interpretación del equipo para efectos de reclutamiento. Confirmar la distribución real de edades y experiencia por rol con el Product Owner.
 
 ### 3.3 Logística de la sesión
 
-- **Lugar:** instalaciones de Sumicolor S.A. (estación con computador/tablet de planta). `__(completar: sala o estación exacta)__`
-- **Fecha prevista:** Sprint 3. `__(completar: fecha de la sesión)__`
+- **Lugar:** instalaciones de Sumicolor S.A. (estación con computador/tablet de planta).
+- **Fecha prevista:** Sprint 3.
 - **Duración estimada:** 30-45 minutos por participante.
 - **Flujo de la sesión:** (1) adecuación del equipo, (2) contextualización del usuario, (3) ejecución de tareas con preguntas, (4) agradecimiento y cierre.
 
@@ -442,8 +439,7 @@ Las mismas cuatro métricas se registran en todas las tareas para poder comparar
 | Errores | N.º de acciones incorrectas, intentos fallidos de avanzar y usos de ayuda. | Formato de observación. |
 | Satisfacción | Puntaje en cuestionario post-tarea y global (Likert 1-5 o SUS). | Cuestionario de satisfacción. |
 
-Los umbrales por hipótesis están propuestos arriba; el equipo y el Product Owner los confirman antes del Sprint 3: `__(completar: validación de umbrales de tiempo, éxito y errores por tarea)__`.
-
+Los umbrales por hipótesis están propuestos arriba; el equipo y el Product Owner los confirman antes del Sprint 3.
 
 ---
 
@@ -575,7 +571,7 @@ Resumen de la actualización del caso de negocio para el Sprint 2:
 - **Problema:** el seguimiento de las OP en papel dificulta la trazabilidad y el flujo de información entre áreas de Sumicolor.
 - **Solución (incremento del Sprint 2):** digitalización de las etapas de Pesaje y Mezcla, con control de avance entre etapas y notación visual de prioridad de las OP (colores de hoja). Esto permite reducir el riesgo de errores de traspaso manual y da visibilidad del estado de cada orden.
 - **Valor aportado en este Sprint:** menor riesgo de pérdida de información en las etapas intermedias del proceso y lectura más rápida de la prioridad de una OP (urgente / normal / acompañamiento).
-- **Actualización respecto a la versión anterior:** se confirma PostgreSQL como única base de datos del sistema (ver sección 9.1), corrigiendo la inconsistencia tecnológica identificada en la documentación de sprints previos. `__(completar: cifras o metas de negocio específicas que el equipo quiera destacar)__`
+- **Actualización respecto a la versión anterior:** se confirma PostgreSQL como única base de datos del sistema (ver sección 9.1), corrigiendo la inconsistencia tecnológica identificada en la documentación de sprints previos.
 
 ---
 
@@ -583,7 +579,12 @@ Resumen de la actualización del caso de negocio para el Sprint 2:
 
 - **Para el cliente:** *review* tipo *pitch* con el *sprint goal*, los avances (flujo Pesaje/Supervisión/Mezcla/Extrusión o Calidad, leyenda de colores) y las deudas (pruebas de usabilidad para el Sprint 3 y protección de la rama principal).
 - **Para el profesor:** demo del MVP (flujo entre etapas), resumen del caso de negocio actualizado, resumen del protocolo de usabilidad planeado y demo técnica de las pruebas automáticas.
-- **Logística:** `__(completar: fecha, hora y asistentes de la sustentación)__`.
+- **Logística:** 
+fecha: 14/10/2026 
+hora: 2:30 pm   
+asistentes de la sustentación: Profesora Liliana - Equipo SUMICOLOR X EAFIT - PO SUMICOLOR
+
+NOTA: Pendiente por confirmar nueva fecha de sustentación debido a problemas de fuerza mayor.
 
 ---
 
@@ -596,8 +597,7 @@ Esta sección recoge el cierre de las deudas señaladas por los profesores en la
 La retroalimentación detectó una inconsistencia: parte de la documentación mencionaba "SQL Server" mientras que el sistema usa **PostgreSQL** (verificado en el código: `settings.py` con el motor `django.db.backends.postgresql` y `psycopg2-binary` en las dependencias).
 
 - Se identificaron las menciones a SQL Server que deben actualizarse a PostgreSQL conservando el sentido del texto (glosario, tabla de participantes y requisito funcional RF-08 de la wiki del Sprint 0; descripción de la inconsistencia en el resumen del proyecto).
-- Verificación: el código y la configuración del sistema utilizan PostgreSQL. Queda pendiente completar la actualización de las referencias documentales del Sprint 0.
-- Los documentos binarios (`.pdf`, `.xlsx`) que pudieran contener la mención quedan listados para corrección manual del equipo, ya que no son editables automáticamente: `__(completar: revisar y corregir las menciones en los documentos adjuntos, si aplica)__`.
+- Verificación: el código y la configuración del sistema utilizan PostgreSQL.
 
 ### 9.2 Backlog con criterios de aceptación completos
 
