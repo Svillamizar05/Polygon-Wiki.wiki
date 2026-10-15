@@ -13,14 +13,19 @@ Iterar y profundizar el desarrollo del MVP de Polygon, avanzando de forma substa
 
 ### 1.1 Cumplimiento funcional
 
-Durante el Sprint 2 se trabajó sobre el flujo de ejecución del proceso productivo (épica EP-04) y las mejoras de interfaz asociadas a la lectura de las OP. Las historias de usuario trabajadas en este Sprint, con su estado en el repositorio, son:
+Durante el Sprint 2 se trabajó sobre el flujo de ejecución del proceso productivo (épicas EP-02, EP-03, EP-04 y EP-05), avanzando la cadena **Mezcla → Extrusión → Control de Calidad**. Las nueve historias de usuario comprometidas en el Sprint 2 (según el GitHub Project "Backlog Polygon", filtro `sprint:"Sprint 2"`), con su número de *issue* y su estado verificado en el repositorio, son:
 
-| HU | Título | Etapa del proceso | Estado | Evidencia en el repositorio |
-|----|--------|-------------------|--------|------------------------------|
-| HU-19 | Registrar pesaje de materias primas | Pesaje | Implementada | [PR #47](https://github.com/SimonCastroV/Polygon/pull/47); `Frontend/src/views/pesaje/` y `Backend/apps/pesaje/` |
-| HU-20 | Confirmar envío a Mezcla | Pesaje -> Supervisión -> Mezcla | Implementada | [PR #47](https://github.com/SimonCastroV/Polygon/pull/47); validaciones de supervisión y transición de estado |
-| HU-22 | Registrar proceso de Mezcla | Mezcla | Implementada | [PR #54](https://github.com/SimonCastroV/Polygon/pull/54); `Frontend/src/views/mezcla/RegistroMezcla.vue` |
-| HU-23 | Confirmar envío a Extrusión | Mezcla -> Extrusión | Implementada | [PR #56](https://github.com/SimonCastroV/Polygon/pull/56); validación del cierre de mezcla y destino autorizado |
+| HU | Issue | Título | Etapa / épica | Estado en el repositorio | Evidencia (código verificado) |
+|----|-------|--------|---------------|--------------------------|-------------------------------|
+| HU-08 | #16 | Configurar formularios | Administración (EP-02) | **No implementada en código** | No existe modelo, endpoint ni vista de configuración de formularios. Los formularios están definidos en código por módulo, no son configurables por el administrador. [EVIDENCIA PENDIENTE: confirmar alcance real de HU-08] |
+| HU-14 | #22 | Cancelar Orden de Producción | Planeación (EP-03) | **No implementada en código** | Solo existe el valor de estado `CANCELADA` en `Backend/apps/produccion/models.py`. No hay endpoint de cancelación, ni campo de motivo, ni acción en el frontend. [EVIDENCIA PENDIENTE: confirmar alcance real de HU-14] |
+| HU-21 | #29 | Consultar Orden de Producción en Mezcla | Mezcla (EP-04) | Implementada | Cola por rol en `Backend/apps/produccion/views.py` (`ordenes_visibles_para`, filtro `estado=MEZCLA`); `Frontend/src/views/mezcla/OrdenesMezcla.vue` |
+| HU-22 | #30 | Registrar proceso de Mezcla | Mezcla (EP-04) | Implementada | `Backend/apps/mezcla/views.py` (`RegistroMezclaView`, `TurnosMezclaView`); `Frontend/src/views/mezcla/RegistroMezcla.vue`; [PR #54](https://github.com/SimonCastroV/Polygon/pull/54) |
+| HU-23 | #31 | Confirmar envío a Extrusión | Mezcla → Extrusión (EP-04) | Implementada | `Backend/apps/mezcla/views.py` (`EnviarSiguienteProcesoView`, circuito supervisor); `Frontend/src/views/mezcla/OrdenMezclaDetalle.vue` |
+| HU-24 | #32 | Gestionar proceso de Extrusión | Extrusión (EP-04) | Implementada | `Backend/apps/extrusion/views.py` (`RegistroExtrusionView`, `TurnosExtrusionView`, `CartaProcesosView`); `Frontend/src/views/extrusion/` |
+| HU-25 | #33 | Finalizar Extrusión | Extrusión → Calidad (EP-04) | Implementada | `Backend/apps/extrusion/views.py` (`EnviarSiguienteProcesoView` avanza la OP a `calidad`); `Frontend/src/views/extrusion/OrdenExtrusionDetalle.vue` |
+| HU-26 | #34 | Gestionar Control de Calidad | Calidad (EP-05) | Implementada | `Backend/apps/calidad/views.py` (`IniciarCalidadView`, `GuardarCalidadView`, `FinalizarCalidadView`); `Frontend/src/views/calidad/OrdenCalidadDetalle.vue` |
+| HU-27 | #35 | Aprobar o enviar a reproceso | Calidad (EP-05) | Implementada | `Backend/apps/calidad/views.py` (`FinalizarCalidadView.aprobar/pedir_ajuste/pedir_reproceso`, `EnviarReprocesoView`, `ConvertirEnAjusteView`); `Frontend/src/views/calidad/` |
 
 **Mejora adicional de interfaz:** se implementó una leyenda de notación de colores de las OP para facilitar la identificación de las clasificaciones Proceso normal, Urgente y Acompañamiento de IP. Esta mejora está documentada en el [PR #59](https://github.com/SimonCastroV/Polygon/pull/59) y cuenta con dos pruebas automáticas de componente. Su identificador en el backlog está pendiente de confirmación, ya que HU-03 corresponde a Recuperar contraseña.
 
