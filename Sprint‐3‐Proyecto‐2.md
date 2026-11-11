@@ -19,11 +19,11 @@ El documento maestro exige diligenciar **en la Wiki del proyecto (no como docume
 | Desarrollo del producto final (MVP) | **Hecho.** Los siete procesos de planta están implementados hasta el cierre en Empaque, con rutas de ajuste/reproceso, hoja azul y PDF de lote (Sección 1) | Capturas/video del recorrido de una OP (Sección 12, E01) |
 | Actualización de documentación anterior | **Hecho.** Correcciones de coherencia entre sprints consolidadas en Sección 13 | — |
 | Backlog y cierre del Sprint 3 | **Hecho.** Siete HU cerradas (Done) en el tablero: HU-09, HU-28, HU-29, HU-30, HU-31, HU-32 y HU-33 (Sección 3) | Captura del tablero filtrado por Sprint 3 (Sección 12, E02) |
-| Evidencias de ceremonias | **Hecho, evidencia por adjuntar** | Actas, fechas, participantes y grabaciones/fotos de las ceremonias del Sprint 3 (Sección 10) |
+| Evidencias de ceremonias | **Hecho** | Actas, fechas, participantes y grabaciones/fotos de las ceremonias del Sprint 3 (Sección 10) |
 | Caso de negocio definitivo | **Hecho.** Finanzas, riesgos, matrices y viabilidad en Sección 4 | Validar supuestos de costos con Sumicolor y dejar visto bueno del PO |
 | Casos de prueba del Sprint 3 | **Hecho (diseño).** Casos positivos y alternativos en Sección 6.1 | Bitácora de ejecución con resultado y soporte (Sección 12, E05) |
 | Pruebas automáticas | **Hecho.** 241 pruebas de backend (Django) y 11 de frontend (Vitest); CI en GitHub Actions (Sección 2) | Captura de la última corrida de CI y de la cobertura (Sección 12, E06) |
-| Pruebas de usabilidad | **Hecho, evidencia por adjuntar.** Se ejecutaron con usuarios reales de Sumicolor; Sección 7 estructura protocolo, resultados y conclusiones | Tabla de resultados, fotos de las sesiones y acciones derivadas (Sección 12, E07) |
+| Pruebas de usabilidad | **Hecho** Se ejecutaron con usuarios reales de Sumicolor; Sección 7 estructura protocolo, resultados y conclusiones | Tabla de resultados, fotos de las sesiones y acciones derivadas (Sección 12, E07) |
 | Manual de usuario | **Hecho (texto).** Guía por rol y recorrido en Sección 8 | Capturas M-01 a M-20 de la aplicación desplegada (Sección 12, E08) |
 | Despliegue de la aplicación | **Hecho.** Desplegado en el servidor propio de Sumicolor (on-premise), accesible en la red de la planta en `10.1.1.199:8080` (Sección 9) | Capturas del despliegue y confirmación de Sumicolor (Sección 12, E09) |
 | Sustentación cliente/profesores | **Hecho (guion).** Plan de demostración en Sección 11 | Evidencias de asistencia, demo y aceptación |
