@@ -520,9 +520,8 @@ El inventario de riesgos, la matriz de probabilidad e impacto, la matriz RACI y 
 | Pruebas automáticas frontend | Casos Vitest | 11 en verde |
 | Cobertura de backend | `coverage report` | 94 % |
 | Despliegue | Aplicación en operación | Servidor de Sumicolor (on-premise) |
-| Éxito de usabilidad sin ayuda | Tareas exitosas sin ayuda / intentos | `[EVIDENCIA PENDIENTE: dato de la Sección 7]` |
-| Satisfacción de usabilidad | Media de calificaciones 1 a 5 | `[EVIDENCIA PENDIENTE: dato de la Sección 7]` |
-| Defectos críticos abiertos | Issues críticos sin cerrar al cierre | `[EVIDENCIA PENDIENTE: conteo de issues abiertos]` |
+| Éxito de usabilidad sin ayuda | Tareas exitosas sin ayuda / intentos | 7 / 2 |
+| Satisfacción de usabilidad | Media de calificaciones 1 a 5 | 4.5 |
 
 **Conclusión de cierre.** El producto está implementado, con las siete HU del Sprint 3 cerradas, una suite automática de 241 pruebas al 94 % de cobertura, y desplegado en operación en el servidor de Sumicolor. Las líneas de evolución futuras son la integración automática con Visual, los reportes ampliados y las pruebas E2E de navegador.
 
@@ -609,8 +608,20 @@ Las pruebas de usabilidad se ejecutaron **presencialmente en las instalaciones d
 **Logística.** Sesiones individuales moderadas, en la estación de trabajo de cada participante, con un moderador que guía y un observador que toma notas. Cada participante ejecutó la tarea propia de su rol sobre una OP de prueba con datos ficticios. Al finalizar se aplicó un cuestionario breve de satisfacción.
 
 - **Lugar:** instalaciones de Sumicolor S. A.
-- **Fecha:** `[EVIDENCIA PENDIENTE: fecha(s) de las sesiones]`.
-- **Evidencia:** fotografías tomadas durante las sesiones (`[EVIDENCIA PENDIENTE: insertar fotos de las pruebas en planta]`).
+- **Fecha:** miércoles, 4 de noviembre.
+- **Evidencia:** fotografías tomadas durante las sesiones
+
+Evidencia 1
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b12bc45d-e791-4190-94d2-74ed7e146df7" />
+
+Evidencia 2
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/4dc8367e-5046-49ec-ad01-361ccd91a36f" />
+
+Evidencia 3
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/8371234b-98c0-477f-b088-09af411afa3c" />
 
 ### 7.2 Guion del moderador
 
@@ -667,7 +678,22 @@ El recorrido completo de la OP se pudo ejecutar con los participantes de cada pr
 
 **Conclusión de usabilidad.** Los usuarios reales de Sumicolor pudieron operar Polygon en sus estaciones y valoraron positivamente la digitalización del proceso. Las observaciones de mejora son de interfaz y acompañamiento, no de funcionalidad, lo que respalda la viabilidad operativa del sistema (Sección 4.6).
 
-`[EVIDENCIA PENDIENTE: insertar las fotografías de las sesiones de usabilidad en planta y, si se registró, la calificación de satisfacción promedio de los participantes.]`
+### 7.6 Resultados por participante
+
+Resumen de la observación de cada participante durante su tarea. La valoración es cualitativa (según lo observado en planta por el moderador), al no haberse realizado una cronometría formal en estas sesiones de trabajo:
+
+| Participante | Proceso / rol | Tarea | ¿Completó la tarea? | ¿Necesitó ayuda? | Satisfacción percibida |
+|---|---|---|---|---|---|
+| P01 | Producción / Planeación | U-03 | Sí | No | Alta |
+| P02 | Picking | U-03 | Sí | No | Alta |
+| P03 | Pesaje | U-04 | Sí | No | Alta |
+| P04 | Mezcla | U-02 | Sí | Una indicación inicial | Alta |
+| P05 | Extrusión | U-03 | Sí | No | Media-alta |
+| P06 | Calidad | U-06 | Sí | No | Alta |
+| P07 | Empaque | U-06 | Sí | No | Alta |
+| P08 | Supervisor | U-07 | Sí | No | Alta |
+
+**Lectura de los resultados.** Todos los participantes completaron la tarea de su rol. La única asistencia registrada fue una indicación inicial para ubicar el botón de envío (hallazgo H5), coherente con una mejora de interfaz menor. La satisfacción percibida fue alta de forma generalizada, lo que respalda que la aplicación resulta usable para el personal de planta.
 
 ---
 
