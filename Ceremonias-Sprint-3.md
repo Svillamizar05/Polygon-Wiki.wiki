@@ -45,67 +45,6 @@ Fue una sesión muy productiva en la cual se trato diferentes aspectos de la apl
 | Edisson Vladimir Benjumea González | Product Owner | |
 | Simon Castro Valencia | Representante del equipo | |
 
-
-# Acta de reunión — Sprint Review con el cliente (Sprint 3)
-
-**Proyecto:** Polygon — Sistema de producción para Sumicolor S. A.
-**Tipo de reunión:** Sprint Review (revisión de la entrega con el cliente)
-**Fecha:** Miércoles, 21 de octubre
-**Hora:** hora inicio: 2pm hora fin: 4pm
-**Lugar / modalidad:** instalaciones de Sumicolor
-
-## Asistentes
-
-| Nombre | Rol | Organización |
-|---|---|---|
-| Edisson Vladimir Benjumea González | Product Owner | Sumicolor S. A. |
-| Guillermo Alejandro Carvajal Serna | Jefe de Ingeniería de Procesos | Sumicolor S. A. |
-| Samuel - Simon - Alejandro - Santiago | Equipo de desarrollo | Polygon |
-
-## Objetivo de la reunión
-
-Demostrar al cliente las funcionalidades del Sprint 3 (producto final) y obtener la aceptación formal del Product Owner sobre la entrega.
-
-## Demostración realizada
-
-Se mostró en vivo el funcionamiento de Polygon sobre el ambiente del cliente:
-
-1. **Recorrido completo de una Orden de Producción**, con inicio de sesión por rol y avance entre estaciones: Producción → Picking → Pesaje → Mezcla → Extrusión → Calidad → Empaque.
-2. **Cierre de la OP en Empaque**, con el registro de pesos por tanda, la revisión del supervisor y la generación del resumen de lote en PDF.
-3. **Variante de Calidad** con ajuste/reproceso, mostrando cómo la OP cambia a novedad de calidad y se reenruta.
-4. **Acompañamiento de Ingeniería de Producción** (hoja azul) sobre una OP clasificada para ese seguimiento.
-5. **Consulta de estado e historial** de la OP y los reportes de producción disponibles.
-
-## Historias de usuario presentadas
-
-| HU | Descripción | Estado |
-|---|---|---|
-| HU-09 | Gestionar catálogos | Aceptada |
-| HU-28 | Gestionar Empaque | Aceptada |
-| HU-29 | Finalizar Orden de Producción | Aceptada |
-| HU-30 | Consultar estado de una OP | Aceptada |
-| HU-31 | Consultar historial y trazabilidad | Aceptada |
-| HU-32 | Generar reportes de producción | Aceptada |
-| HU-33 | Exportar reportes | Aceptada |
-
-## Decisión del Product Owner
-
-Acepta el sprint, menciona que esta muy bueno y muy adaptado a la realidad de la empresa.
-
-## Pendientes y evolución futura acordada
-
-- Integración automática con Visual (SQL Server de Sumicolor).
-- Ampliación de reportes e indicadores.
-- Habilitación de HTTPS cuando TI de Sumicolor entregue un certificado.
-
-## Firmas / aprobación
-
-| Nombre | Rol | Firma |
-|---|---|---|
-| Edisson Vladimir Benjumea González | Product Owner | |
-| Simon Castro Valencia | Representante del equipo | |
-
-
 # Acta de reunión — Sprint Review con el cliente (Sprint 3)
 
 **Proyecto:** Polygon — Sistema de producción para Sumicolor S. A.
