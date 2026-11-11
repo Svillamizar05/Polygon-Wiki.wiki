@@ -263,7 +263,7 @@ Los Sprints 1 y 2 entregaron las etapas previas del proceso (Producción, Pickin
 
 Captura del tablero de GitHub Projects Sprint 3
 
-![Sprint 3](image.png)
+<img width="1917" height="721" alt="image" src="https://github.com/user-attachments/assets/129a0f4d-cf6d-46e4-b64f-702a708a9e17" />
 
 ---
 ## 4. Caso de negocio — versión final
