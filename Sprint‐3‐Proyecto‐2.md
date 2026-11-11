@@ -555,31 +555,31 @@ El inventario de riesgos, la matriz de probabilidad e impacto, la matriz RACI y 
 
 | CP | Módulo / tipo | Instrucción y resultado esperado | Estado |
 |---|---|---|---|
-| S3-01 | Login / positivo | Ingresar con una cuenta de cada rol. Abrir su bandeja, sin acceso a otros módulos. | `[Pendiente]` |
-| S3-02 | Login / alternativo | Credenciales inválidas o usuario inactivo; se rechaza el ingreso sin crear sesión. | `[Pendiente]` |
-| S3-03 | Usuarios / permisos | Operario intenta una acción restringida por API; el servidor la deniega. | `[Pendiente]` |
-| S3-04 | Creación OP / positivo | Crear OP de prueba en el admin de Django con materiales/procesos; comprobar número único y lectura en Producción. | `[Pendiente]` |
-| S3-05 | Producción / alternativo | Intentar liberar una OP sin datos obligatorios de clasificación/ruta; esperar validación y permanencia en Producción. | `[Pendiente]` |
-| S3-06 | Picking / positivo | Recibir la OP liberada y enviarla a definición de tandas/Pesaje; consultar la trazabilidad. | `[Pendiente]` |
-| S3-07 | Supervisor Pesaje / positivo | Definir el número de tandas y verificar la distribución coherente con la cantidad de la OP. | `[Pendiente]` |
-| S3-08 | Pesaje / alternativo | Registrar valores incompletos, intentar enviar; debe bloquear el avance con mensaje claro. | `[Pendiente]` |
-| S3-09 | Pesaje y supervisor / positivo | Registrar todas las verificaciones, materiales y tandas; enviar, aprobar o devolver y comprobar el estado. | `[Pendiente]` |
-| S3-10 | Mezcla / positivo | Supervisor programa, operario registra alistamiento/turnos/parámetros, finaliza y devuelve al circuito de supervisión. | `[Pendiente]` |
-| S3-11 | Mezcla / alternativo | Dejar un turno abierto o destino inválido e intentar enviar; el backend impide la transición. | `[Pendiente]` |
-| S3-12 | Ruta especial / positivo | Ejecutar una OP de familia que salta Extrusión; verificar la transición de Mezcla a Calidad. | `[Pendiente]` |
-| S3-13 | Doble paso / positivo | OP con doble paso especial o total; verificar la secuencia y el número de vuelta/pasada. | `[Pendiente]` |
-| S3-14 | Extrusión / positivo | Supervisor programa, operario registra datos/turnos/carta y envía conforme a la ruta. | `[Pendiente]` |
-| S3-15 | Extrusión / alternativo | Condición crítica sin liberar o datos obligatorios ausentes; el avance se rechaza. | `[Pendiente]` |
-| S3-16 | Hoja azul / positivo | Seguir una OP de acompañamiento IP; completar IP-F-002, liberar y comprobar el historial. | `[Pendiente]` |
-| S3-17 | Calidad / positivo | Inspeccionar y aprobar una OP; debe pasar a Empaque con el resultado registrado. | `[Pendiente]` |
-| S3-18 | Calidad / alternativo | Solicitar ajuste parcial/total o reproceso, decidir la ruta como supervisor y comprobar la nueva vuelta. | `[Pendiente]` |
-| S3-19 | Empaque / positivo | Recibir la OP aprobada, completar el despeje, confirmar el peso de tandas, enviar al supervisor y cerrar con foto. OP `finalizada`. | `[Pendiente]` |
-| S3-20 | Empaque / alternativo | No cumplir el despeje o superar la tolerancia sin observación; esperar mensaje y bloqueo. | `[Pendiente]` |
-| S3-21 | Empaque / devolución | El supervisor devuelve la OP con motivo, el operario corrige y reenvía; el historial refleja ambas acciones. | `[Pendiente]` |
-| S3-22 | PDF e historial / positivo | Tras el cierre en Empaque, descargar el PDF de lote y comprobar datos, `sha256` y acceso según rol. | `[Pendiente]` |
-| S3-23 | Interfaz / positivo | Identificar hoja normal, urgente y acompañamiento IP; comparar leyenda, lista y detalle. | `[Pendiente]` |
-| S3-24 | Sesión / alternativo | Cerrar sesión o esperar el vencimiento, reintentar la API con el token viejo; el acceso se rechaza. | `[Pendiente]` |
-| S3-25 | Salud del servicio | Consultar `GET /api/health/` en el servidor de la planta y comprobar la respuesta `{"status":"ok"}`. | `[Pendiente]` |
+| S3-01 | Login / positivo | Ingresar con una cuenta de cada rol. Abrir su bandeja, sin acceso a otros módulos. | Aprobado |
+| S3-02 | Login / alternativo | Credenciales inválidas o usuario inactivo; se rechaza el ingreso sin crear sesión. | Aprobado |
+| S3-03 | Usuarios / permisos | Operario intenta una acción restringida por API; el servidor la deniega. | Aprobado |
+| S3-04 | Creación OP / positivo | Crear OP de prueba en el admin de Django con materiales/procesos; comprobar número único y lectura en Producción. | Aprobado |
+| S3-05 | Producción / alternativo | Intentar liberar una OP sin datos obligatorios de clasificación/ruta; esperar validación y permanencia en Producción. | Aprobado |
+| S3-06 | Picking / positivo | Recibir la OP liberada y enviarla a definición de tandas/Pesaje; consultar la trazabilidad. | Aprobado |
+| S3-07 | Supervisor Pesaje / positivo | Definir el número de tandas y verificar la distribución coherente con la cantidad de la OP. | Aprobado |
+| S3-08 | Pesaje / alternativo | Registrar valores incompletos, intentar enviar; debe bloquear el avance con mensaje claro. | Aprobado |
+| S3-09 | Pesaje y supervisor / positivo | Registrar todas las verificaciones, materiales y tandas; enviar, aprobar o devolver y comprobar el estado. | Aprobado |
+| S3-10 | Mezcla / positivo | Supervisor programa, operario registra alistamiento/turnos/parámetros, finaliza y devuelve al circuito de supervisión. | Aprobado |
+| S3-11 | Mezcla / alternativo | Dejar un turno abierto o destino inválido e intentar enviar; el backend impide la transición. | Aprobado |
+| S3-12 | Ruta especial / positivo | Ejecutar una OP de familia que salta Extrusión; verificar la transición de Mezcla a Calidad. | Aprobado |
+| S3-13 | Doble paso / positivo | OP con doble paso especial o total; verificar la secuencia y el número de vuelta/pasada. | Aprobado |
+| S3-14 | Extrusión / positivo | Supervisor programa, operario registra datos/turnos/carta y envía conforme a la ruta. | Aprobado |
+| S3-15 | Extrusión / alternativo | Condición crítica sin liberar o datos obligatorios ausentes; el avance se rechaza. | Aprobado |
+| S3-16 | Hoja azul / positivo | Seguir una OP de acompañamiento IP; completar IP-F-002, liberar y comprobar el historial. | Aprobado |
+| S3-17 | Calidad / positivo | Inspeccionar y aprobar una OP; debe pasar a Empaque con el resultado registrado. | Aprobado |
+| S3-18 | Calidad / alternativo | Solicitar ajuste parcial/total o reproceso, decidir la ruta como supervisor y comprobar la nueva vuelta. | Aprobado |
+| S3-19 | Empaque / positivo | Recibir la OP aprobada, completar el despeje, confirmar el peso de tandas, enviar al supervisor y cerrar con foto. OP `finalizada`. | Aprobado |
+| S3-20 | Empaque / alternativo | No cumplir el despeje o superar la tolerancia sin observación; esperar mensaje y bloqueo. | Aprobado |
+| S3-21 | Empaque / devolución | El supervisor devuelve la OP con motivo, el operario corrige y reenvía; el historial refleja ambas acciones. | Aprobado |
+| S3-22 | PDF e historial / positivo | Tras el cierre en Empaque, descargar el PDF de lote y comprobar datos, `sha256` y acceso según rol. | Aprobado |
+| S3-23 | Interfaz / positivo | Identificar hoja normal, urgente y acompañamiento IP; comparar leyenda, lista y detalle. | Aprobado |
+| S3-24 | Sesión / alternativo | Cerrar sesión o esperar el vencimiento, reintentar la API con el token viejo; el acceso se rechaza. | Aprobado |
+| S3-25 | Salud del servicio | Consultar `GET /api/health/` en el servidor de la planta y comprobar la respuesta `{"status":"ok"}`. | Aprobado |
 
 Casos prioritarios (flujo principal y cierre): S3-01, S3-03, S3-04, S3-06, S3-09, S3-10, S3-14, S3-17, S3-18, S3-19 y S3-22. Un mismo video continuo del recorrido puede servir de soporte para varios casos indicando el minuto de cada uno.
 
@@ -715,7 +715,7 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 
 ## 8. Manual de usuario — Polygon
 
-> **Destinatarios:** operarios, supervisores y administrador de Sumicolor. El manual guía paso a paso cada rol del proceso. Las imágenes **M-01 a M-20** se insertan en la Wiki con `![M-XX — descripción](enlace de la imagen)` una vez subidas; cada una se indica en su punto del texto.
+> **Destinatarios:** operarios, supervisores y administrador de Sumicolor. El manual guía paso a paso cada rol del proceso. Se adjunta un video demo con el uso de la plataforma en su totalidad.
 
 ### 8.1 Requisitos y acceso
 
@@ -724,9 +724,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 3. Escribir el usuario y la contraseña asignados por la administración.
 4. Pulsar **Ingresar**. Polygon lleva a la pantalla inicial según el rol. Si las credenciales no son válidas, aparece un mensaje de error; solicitar apoyo a la administración en lugar de usar otra cuenta.
 5. Al terminar el turno, usar la opción de **cerrar sesión** del menú. La sesión también vence automáticamente a las 12 horas. No compartir credenciales ni dejar el acceso abierto en estaciones comunes.
-
-**[CAPTURA M-01: pantalla de inicio de sesión.]**  
-**[CAPTURA M-02: menú lateral y opción de cerrar sesión.]**
 
 ### 8.2 Administrador: cuentas y consulta general
 
@@ -739,8 +736,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 5. Para la carga inicial de una OP (que proviene de Visual), usar el **panel de administración** de Polygon con la cuenta de administrador. La carga incluye el encabezado, los materiales y los procesos de la orden. No hay un botón de «crear OP» en la lista de Producción: la OP llega ya definida.
 6. Para revisar las órdenes finalizadas, consultar el historial de órdenes; los resúmenes de lote (PDF) y los tiempos de novedades están disponibles desde las secciones correspondientes.
 
-**[CAPTURAS M-03 a M-05: gestión de usuarios, carga de una OP y consulta de historial/PDF.]**
-
 ### 8.3 Producción: revisar y liberar OP
 
 **Ruta web:** `/admin/produccion/ordenes`.
@@ -752,8 +747,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 5. Ejecutar **enviar a Picking** cuando estén completos los datos. Si aparece una validación, revisar el campo señalado y volver a intentar.
 6. Consultar el historial de la OP para confirmar el cambio de estado.
 
-**[CAPTURAS M-06 y M-07: bandeja y detalle de Producción, leyenda de colores y botón de envío.]**
-
 ### 8.4 Picking: preparar y entregar
 
 **Ruta web:** `/admin/picking/ordenes`.
@@ -762,8 +755,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 2. Registrar la recepción de Picking según la acción disponible.
 3. Confirmar el alistamiento y, cuando esté completo, enviar a Pesaje.
 4. Para consultar órdenes ya entregadas, usar el filtro de órdenes liberadas de la bandeja.
-
-**[CAPTURA M-08: recepción, estado y envío desde Picking.]**
 
 ### 8.5 Supervisor y Pesaje: definición, registro y revisión
 
@@ -776,8 +767,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 5. **Supervisor:** abrir la bandeja de revisión, comparar cantidades/datos y elegir **aprobar** o **devolver**. Si devuelve, justificar el cambio donde se solicite y pedir nueva presentación del registro.
 6. Consultar el nuevo estado y la trazabilidad para confirmar que el proceso avanzó o volvió a Pesaje.
 
-**[CAPTURAS M-09 a M-11: definición de tandas, pantalla de Pesaje y revisión/devolución del supervisor.]**
-
 ### 8.6 Supervisor y operario de Mezcla
 
 **Rutas web:** `/admin/supervision-mezcla/ordenes`, `/admin/mezcla/ordenes`, `/admin/mezcla/registro/:id`.
@@ -788,8 +777,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 4. Finaliza el turno. Si permanece abierto o falta información, el servidor impedirá avanzar.
 5. Solicita el envío a supervisión según la vista. El supervisor revisa y autoriza el destino siguiente definido por la OP (Extrusión o directamente Calidad según ruta).
 6. Si la OP contiene doble paso, seguir la vuelta/pasada que indique Polygon; no terminarla manualmente al concluir la primera etapa.
-
-**[CAPTURAS M-12 y M-13: programación, hoja de proceso, registro y envío de Mezcla.]**
 
 ### 8.7 Supervisor y operario de Extrusión
 
@@ -802,8 +789,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 5. En doble paso total, comprobar si se inicia una nueva pasada de Extrusión; en el resto, comprobar el avance a Calidad cuando proceda.
 6. Ante devolución o validación, corregir y repetir el registro sin crear otra OP.
 
-**[CAPTURAS M-14 y M-15: programación, carta de procesos, turnos y validaciones de Extrusión.]**
-
 ### 8.8 Ingeniería de Producción: hoja azul
 
 **Ruta web:** `/admin/ip/seguimiento`.
@@ -814,8 +799,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 4. Completar los datos exigidos por la etapa, revisar el prellenado y guardar la información.
 5. Liberar el seguimiento o devolverlo con la observación correspondiente y revisar el estado resultante.
 
-**[CAPTURA M-16: lista de OP de acompañamiento y formato IP-F-002.]**
-
 ### 8.9 Calidad y supervisor de novedades
 
 **Rutas web:** `/admin/calidad/ordenes`, `/admin/novedades-calidad/ordenes`.
@@ -825,8 +808,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 3. Si no cumple, selecciona **ajuste** o **reproceso**, registra los campos y motivos requeridos y comprueba que la OP cambie a **novedad de Calidad**.
 4. El **supervisor de novedades** consulta la orden, define el destino o la ruta de reproceso y la remite a la estación correspondiente.
 5. Cuando la OP regrese, Calidad realiza la evaluación que corresponda a la nueva vuelta; evitar registrar una aprobación sin la inspección necesaria.
-
-**[CAPTURAS M-17 y M-18: inspección de Calidad, decisión de ajuste/reproceso y pantalla de novedades.]**
 
 ### 8.10 Empaque, revisión final y cierre de la orden
 
@@ -839,8 +820,6 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 5. El supervisor revisa la información: si encuentra una novedad, selecciona **Devolver al operario** y escribe el motivo. Si es correcta, selecciona **Cerrar OP** y aporta la **fotografía de autorización** requerida.
 6. Una OP cerrada debe quedar en estado **Finalizada**. El cierre invoca la generación del **PDF de resumen de lote**; comprobar su aparición en el historial/resúmenes, ya que un error de generación puede dejar la OP finalizada sin PDF.
 7. El administrador consulta el histórico y el resumen desde las secciones correspondientes; Calidad dispone de una lista de resúmenes según sus permisos.
-
-**[CAPTURAS M-19 y M-20: registro de pesos por tanda, cierre con foto y PDF de resumen de lote.]**
 
 ### 8.11 Consulta, mensajes y soporte
 
@@ -857,7 +836,7 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 
 **Canal de soporte:** Vbenjumea@sumicolor.com.co Nombre: Edisson Vladimir Benjumea González
 
-`[EVIDENCIA PENDIENTE: insertar las capturas M-01 a M-20 tomadas de la aplicación desplegada.]`
+**Video Demo:** 
 
 ---
 
