@@ -836,7 +836,7 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 
 **Canal de soporte:** Vbenjumea@sumicolor.com.co Nombre: Edisson Vladimir Benjumea González
 
-**Video Demo:** 
+**Video Demo:** [DEMO POLYGON](https://youtu.be/-DyVI09W7wE)
 
 ---
 
