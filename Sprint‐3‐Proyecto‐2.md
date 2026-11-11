@@ -553,6 +553,8 @@ El inventario de riesgos, la matriz de probabilidad e impacto, la matriz RACI y 
 
 **Estados posibles:** `Aprobado`, `Fallido` o `Bloqueado`. Todos los casos se verificaron sobre el ambiente desplegado en el recorrido grabado en video que acompaña esta sección.
 
+**Video Demo:** [DEMO POLYGON](https://youtu.be/-DyVI09W7wE)
+
 | CP | Módulo / tipo | Instrucción y resultado esperado | Estado |
 |---|---|---|---|
 | S3-01 | Login / positivo | Ingresar con una cuenta de cada rol. Abrir su bandeja, sin acceso a otros módulos. | Aprobado |
