@@ -167,3 +167,51 @@ Evidencia 3
 
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/8371234b-98c0-477f-b088-09af411afa3c" />
 
+# Acta de reunión — Sesión de despliegue en Sumicolor (Sprint 3)
+
+**Proyecto:** Polygon — Sistema de producción para Sumicolor S. A.
+**Tipo de reunión:** Sesión de trabajo para el despliegue en producción
+**Fecha:** Viernes, 6 de noviembre
+**Hora:** hora inicio: 2pm hora fin: 4pm
+**Lugar:** Instalaciones de Sumicolor S. A. (servidor de la planta)
+
+## Asistentes
+
+| Nombre | Rol | Organización |
+|---|---|---|
+| Edisson Vladimir Benjumea González | Product Owner | Sumicolor S. A. |
+| Guillermo Alejandro Carvajal Serna | Jefe de Ingeniería de Procesos | Sumicolor S. A. |
+| Samuel - Simon - Alejandro - Santiago | Equipo de desarrollo | Polygon |
+
+## Objetivo de la reunión
+
+Instalar y poner en marcha Polygon en el servidor propio de Sumicolor, dejando la aplicación accesible para los usuarios dentro de la red de la planta.
+
+## Trabajo realizado
+
+1. Instalación de las herramientas base en el servidor de la planta (entorno de ejecución del backend, base de datos, servidor web y de aplicación).
+2. Creación de la base de datos de Polygon y carga de la configuración del entorno directamente en el servidor, sin exponer credenciales fuera de él.
+3. Aplicación de las migraciones, recopilación de archivos estáticos y creación del usuario administrador.
+4. Compilación y publicación del frontend, con el reenvío de las llamadas de la API hacia el backend.
+5. Registro de la aplicación como servicio para que arranque automáticamente al reiniciar el servidor.
+6. Apertura del puerto de la aplicación en la red interna y ajuste de permisos.
+7. Carga de los catálogos y las cartas de proceso de Sumicolor, y creación de las cuentas por rol.
+8. Verificación del funcionamiento con el recorrido de una Orden de Producción de prueba desde otro equipo de la red.
+
+## Resultado
+
+La aplicación quedó **desplegada y en operación** en el servidor de Sumicolor, accesible desde la red de la planta en la dirección `http://10.1.1.199:8080`. El endpoint de salud `/api/health/` respondió correctamente y se completó un recorrido de prueba de una OP.
+
+## Pendientes acordados
+
+- Programar los respaldos periódicos de la base de datos y de las fotografías de autorización.
+- Habilitar HTTPS cuando TI de Sumicolor entregue un certificado.
+- Integración futura con Visual (SQL Server).
+
+## Observaciones
+
+Todo ocurrio segun lo esperado y el despligue fue exitoso.
+
+## Evidencia asociada
+
+<img width="1600" height="812" alt="image" src="https://github.com/user-attachments/assets/d2672a32-b813-4193-bede-af14aaad6c07" />
