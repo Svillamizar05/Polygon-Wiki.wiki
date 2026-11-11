@@ -316,7 +316,7 @@ Según el análisis de mercado desarrollado en Sprint 1, Polygon se relaciona co
 
 **Diferenciación:** una solución adaptada al recorrido productivo de Sumicolor que no requiere, para esta entrega, replicar todas las funciones de un ERP o MES empresarial.
 
-**Fuentes de investigación presentadas previamente:** Cintel / Claro Empresas sobre madurez digital, Estrategia Nacional Digital 2023-2026 de MinTIC, estudio institucional UNIMINUTO sobre adopción tecnológica, análisis de industria 4.0 de LatinPyme y glosario MES de Tractian. Se conservan en [Sprint 1 — Análisis del Mercado](Sprint-1-Proyecto-2#52-análisis-del-mercado). Las estadísticas allí citadas no se han vuelto a contrastar en esta edición.
+**Fuentes de investigación presentadas previamente:** Cintel / Claro Empresas sobre madurez digital, Estrategia Nacional Digital 2023-2026 de MinTIC, estudio institucional UNIMINUTO sobre adopción tecnológica, análisis de industria 4.0 de LatinPyme y glosario MES de Tractian. Se conservan en [Sprint 1 — Análisis del Mercado](https://github.com/Svillamizar05/Polygon-Wiki/wiki/Sprint%E2%80%901%E2%80%90Proyecto%E2%80%902#52-an%C3%A1lisis-del-mercado). Las estadísticas allí citadas no se han vuelto a contrastar en esta edición.
 
 ### 4.3 Producto, servicio y forma de operación
 
