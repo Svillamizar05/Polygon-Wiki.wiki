@@ -187,7 +187,27 @@ La rama `main` está protegida: un cambio solo se integra mediante Pull Request 
 
 La ejecución local de la suite da `Ran 241 tests ... OK` con 94 % de cobertura. En GitHub Actions, el mismo conjunto de pruebas y controles se ejecuta de forma automática en cada Pull Request hacia `main`.
 
-`[EVIDENCIA PENDIENTE: captura de la corrida del CI en GitHub Actions sobre el commit final, con los jobs backend y frontend en verde, y captura de la salida de coverage report.]`
+CI en GitHub Actions:
+
+Evidencia 1 - backend
+
+<img width="1900" height="865" alt="image" src="https://github.com/user-attachments/assets/2e11da65-5c9c-4307-bca5-2a2bf33d1e8b" />
+
+Evidencia 2 - frontend
+
+<img width="1897" height="751" alt="image" src="https://github.com/user-attachments/assets/a714595d-9bab-4652-824e-cce588a80c60" />
+
+Consola de pruebas:
+
+Evidencia 1 - comando venv\Scripts\python.exe -m coverage run --source=apps manage.py test
+
+<img width="1457" height="535" alt="image" src="https://github.com/user-attachments/assets/c3ec41c2-619c-4e60-a611-e50db26e99fc" />
+
+Evidencia 2 - comando venv\Scripts\python.exe -m coverage report
+
+<img width="1067" height="721" alt="image" src="https://github.com/user-attachments/assets/836c149c-a28c-4b97-a101-7cca07f8d5cd" />
+
+
 
 ### 2.4 Cómo reproducir la ejecución
 
