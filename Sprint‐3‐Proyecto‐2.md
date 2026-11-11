@@ -922,7 +922,7 @@ Más allá del chequeo de salud, el funcionamiento se validó con el recorrido c
 | Exposición de red | Solo el puerto 8080 (IIS) visible en la red; base de datos y aplicación no expuestas |
 | HTTPS | El acceso es por HTTP en la red interna; queda habilitar HTTPS si TI entrega un certificado |
 
-`[EVIDENCIA PENDIENTE: captura de la aplicación funcionando en el servidor (pantalla de login y una OP), y la imagen compartida por Sumicolor que confirma el despliegue en su servidor local.]`
+<img width="1600" height="812" alt="image" src="https://github.com/user-attachments/assets/1cffb279-1d3b-4429-89db-b2f3c1e0725b" />
 
 ---
 
@@ -939,13 +939,13 @@ El documento maestro pide conservar, por cada sprint, las evidencias de las cere
 
 > El trabajo del equipo de desarrollo se coordinó directamente en el tablero de GitHub Projects (issues, ramas y Pull Requests) y en el flujo de trabajo diario, más que en ceremonias internas formales. Las reuniones formales del Sprint 3 se concentraron en la relación con el cliente, que es donde se tomaron las decisiones de alcance y la aceptación de la entrega.
 
-Fecha reunión de seguimiento con el cliente: Viernes, 16 de octubre
+**Fecha reunión de seguimiento con el cliente:** viernes, 16 de octubre
 
-Fecha del sprint Review con el cliente: Miércoles, 21 de octubre
+**Fecha del sprint review con el cliente:** miércoles, 21 de octubre
 
-Fecha de la sesión de pruebas de usabilidad: Miércoles, 4 de noviembre
+**Fecha de la sesión de pruebas de usabilidad:** miércoles, 4 de noviembre
 
-Fecha de la sesión de despliegue en Sumicolor: Viernes, 6 de noviembre
+**Fecha de la sesión de despliegue en SUMICOLOR:** viernes, 6 de noviembre
 
 ---
 
