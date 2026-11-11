@@ -113,7 +113,7 @@ Todas estas rutas están definidas en el código y cubiertas por las pruebas aut
 - **PDF de lote:** `Backend/apps/empaque/views.py::CerrarOrdenView` llama a `guardar_resumen` **al cerrar la OP en Empaque**; `Backend/apps/calidad/resumen_lote.py` genera el PDF y su huella SHA-256. Si esa generación fallara, la OP puede quedar finalizada sin PDF: es un punto a vigilar al cierre. Nota de coherencia: algún comentario heredado en el código menciona «al aprobar en Calidad», pero el punto de llamada real es Empaque (ver Sección 13).
 - **Límites conocidos:** la integración en vivo con Visual (SQL Server) aún no está implementada; la OP se carga por el admin de Django. El motor de configuración dinámica de módulos/formularios que se describió en el Sprint 0 (HU-07/HU-08) **no** forma parte del alcance final del MVP (ver Sección 13).
 
-`[EVIDENCIA PENDIENTE: capturas de las bandejas principales y video corto de una OP normal hasta finalizada, una variante especial (doble paso o salto de Extrusión) y un ajuste/reproceso desde Calidad.]`
+<img width="1670" height="802" alt="image" src="https://github.com/user-attachments/assets/ebf5d3c7-407a-4376-b386-e9b3f9f2bf13" />
 
 ### 1.6 Resumen de arquitectura y módulos
 
@@ -383,8 +383,6 @@ El beneficio principal de Polygon es el **tiempo operativo que se libera** al re
 
 **Interpretación.** Gracias a que la operación on-premise es de bajo costo ($1.066.000/mes), incluso el escenario conservador de 1 minuto por OP deja un beneficio neto positivo y recupera la inversión, aunque a largo plazo (unos 4 años). En el escenario base de 2 minutos por OP, la inversión se recupera en menos de año y medio y el balance a 36 meses es ampliamente positivo. El modelo asume que el tiempo liberado se traduce en valor (redistribución de tareas u horas evitadas); confirmarlo con el cliente reforzaría el caso.
 
-`[EVIDENCIA PENDIENTE: confirmación del volumen real de OP y del valor del tiempo operativo con Sumicolor, para sustituir los supuestos del modelo por cifras del cliente.]`
-
 ### 4.5 Riesgos
 
 #### 4.5.1 Inventario de riesgos
@@ -581,8 +579,6 @@ De este modo, la verificación funcional manual (recorrido en la app) y la autom
 ### 6.3 Informe de defectos
 
 Los defectos detectados durante las pruebas se registran como issues en GitHub, enlazados a la HU y al PR que los corrige, y se vuelve a ejecutar el caso para confirmar la solución.
-
-`[EVIDENCIA PENDIENTE: lista de issues de defectos abiertos/cerrados del Sprint 3, si los hubo, con su prioridad y el PR de corrección.]`
 
 ---
 
@@ -968,7 +964,6 @@ Guion de la demostración frente a los profesores, con la correspondencia a cada
 | Manual de usuario | Guiar una acción de dos o más roles con las capturas del manual | Sección 8 (M-01 a M-20) |
 | Calidad / automatización | Resultado de las pruebas (241 OK), cobertura 94 %, CI en GitHub Actions | Sección 2 y Sección 6 |
 
-`[EVIDENCIA PENDIENTE: enlace o archivo de la presentación usada en la sustentación.]`
 
 ---
 
