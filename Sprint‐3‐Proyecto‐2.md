@@ -969,6 +969,7 @@ Guion de la demostración frente a los profesores, con la correspondencia a cada
 | Manual de usuario | Guiar una acción de dos o más roles con las capturas del manual | Sección 8 (M-01 a M-20) |
 | Calidad / automatización | Resultado de las pruebas (241 OK), cobertura 94 %, CI en GitHub Actions | Sección 2 y Sección 6 |
 
+Link Presentación Sprint 3: [Sprint 3 Presentación](https://canva.link/nnrai4ljjc2ejc1)
 
 ---
 
