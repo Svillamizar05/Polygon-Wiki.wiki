@@ -839,7 +839,7 @@ Resumen de la observación de cada participante durante su tarea. La valoración
 | La OP figura finalizada pero no se ve PDF | Informar el identificador a administración/soporte, sin volver a cerrar la OP |
 | Error o pérdida de conexión | Registrar hora, OP, pantalla y mensaje; verificar antes de intentar duplicar acciones |
 
-**Canal de soporte:** `[PENDIENTE: nombre o correo del responsable de soporte en Sumicolor/equipo.]`
+**Canal de soporte:** Vbenjumea@sumicolor.com.co Nombre: Edisson Vladimir Benjumea González
 
 `[EVIDENCIA PENDIENTE: insertar las capturas M-01 a M-20 tomadas de la aplicación desplegada.]`
 
@@ -939,7 +939,13 @@ El documento maestro pide conservar, por cada sprint, las evidencias de las cere
 
 > El trabajo del equipo de desarrollo se coordinó directamente en el tablero de GitHub Projects (issues, ramas y Pull Requests) y en el flujo de trabajo diario, más que en ceremonias internas formales. Las reuniones formales del Sprint 3 se concentraron en la relación con el cliente, que es donde se tomaron las decisiones de alcance y la aceptación de la entrega.
 
-**`[EVIDENCIA PENDIENTE: fecha de cada reunión y los documentos/fotos de soporte.]`**
+Fecha reunión de seguimiento con el cliente: Viernes, 16 de octubre
+
+Fecha del sprint Review con el cliente: Miércoles, 21 de octubre
+
+Fecha de la sesión de pruebas de usabilidad: Miércoles, 4 de noviembre
+
+Fecha de la sesión de despliegue en Sumicolor: Viernes, 6 de noviembre
 
 ---
 
