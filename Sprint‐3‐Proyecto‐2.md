@@ -932,7 +932,7 @@ El documento maestro pide conservar, por cada sprint, las evidencias de las cere
 
 | Reunión | Participantes | Objetivo y acuerdos | Evidencia |
 |---|---|---|---|
-| Reunión de seguimiento con el cliente | PO de Sumicolor, gerente, jefe de ingeniería de procesos y equipo de desarrollo | Presentación del avance del Sprint y alineación de prioridades con el cliente | `[EVIDENCIA PENDIENTE: acta de la reunión]` |
+| Reunión de seguimiento con el cliente | PO de Sumicolor, gerente, jefe de ingeniería de procesos y equipo de desarrollo | Presentación del avance del Sprint y alineación de prioridades con el cliente | [Reunión de seguimiento con el cliente](https://github.com/Svillamizar05/Polygon-Wiki/wiki/Ceremonias-Sprint-3#acta-de-reuni%C3%B3n--seguimiento-con-el-cliente-sprint-3) |
 | Sprint Review con el cliente | PO de Sumicolor, gerente, jefe de ingeniería de procesos y equipo de desarrollo | Demostración de las funcionalidades del Sprint 3 y aceptación del Product Owner | `[EVIDENCIA PENDIENTE: acta de la reunión / aceptación del PO]` |
 | Sesión de pruebas de usabilidad | Operarios de Sumicolor por proceso y equipo de desarrollo | Ejecución del protocolo de usabilidad en planta (ver Sección 7) | `[EVIDENCIA PENDIENTE: fotografías de las sesiones]` |
 | Sesión de despliegue en Sumicolor | Equipo de desarrollo y TI de Sumicolor | Instalación y puesta en marcha de Polygon en el servidor de la planta (ver Sección 9) | `[EVIDENCIA PENDIENTE: acta o fotografías del despliegue]` |
